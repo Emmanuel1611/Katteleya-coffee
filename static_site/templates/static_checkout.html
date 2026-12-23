@@ -1,0 +1,35 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block content %}
+<div class="relative min-h-[45vh] md:min-h-[50vh] bg-cover bg-center bg-no-repeat flex items-center justify-center"
+    style="background-image: url('{% static "images/checkout-bg.jpg" %}');">
+    <div class="absolute inset-0 bg-black/65"></div>
+</div>
+<div class="bg-zinc-950 text-white py-12 sm:py-16 md:py-24">
+    <div class="max-w-3xl mx-auto px-4 sm:px-6">
+        <p class="text-center text-2xl font-light mb-10">Your order is ready to be sent via WhatsApp</p>
+        <div class="bg-zinc-900 rounded-3xl p-8 mb-10">
+            <div id="checkout-items"></div>
+            <div class="flex justify-between items-center pt-6 text-3xl font-semibold">
+                <span class="text-gray-400">Total</span>
+                <span id="checkout-total" class="text-emerald-400"></span>
+            </div>
+        </div>
+        <a id="whatsapp-link" href="#" target="_blank" rel="noopener"
+            class="block w-full text-center bg-emerald-600 hover:bg-emerald-500 transition-colors text-white text-2xl font-medium py-7 rounded-3xl shadow-xl shadow-emerald-900/30">Send Order via WhatsApp</a>
+        <p class="text-center text-gray-400 mt-6 text-sm">This will open WhatsApp and send your complete order details directly to us.<br>We will confirm your order shortly!</p>
+        <div class="flex justify-center gap-4 mt-10">
+            <a href="{% url 'cart' %}" class="text-emerald-400 hover:text-white transition-colors flex items-center gap-2">← Back to Cart</a>
+        </div>
+    </div>
+</div>
+<template id="checkout-row">
+    <div class="flex justify-between items-center py-4 border-b border-zinc-700 last:border-0">
+        <div>
+            <h3 data-name class="font-semibold"></h3>
+            <p data-price class="text-emerald-400"></p>
+        </div>
+        <div data-subtotal class="text-right font-semibold text-emerald-400"></div>
+    </div>
+</template>
+{% endblock %}

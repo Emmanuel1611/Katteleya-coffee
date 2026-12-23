@@ -29,7 +29,7 @@
     <div class="absolute inset-0 flex items-center justify-center text-center px-4 sm:px-6">
       <div class="max-w-4xl">
         <h1 class="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold text-white leading-none">Time to
-          Discover<br><span class="text-emerald-400">Cattleya House</span></h1>
+          Discover<br><span class="text-emerald-400">Cattleya's Coffee </span></h1>
         <p class="mt-6 sm:mt-8 text-white text-base sm:text-lg">Discover the perfect blend of tradition and innovation
           in every cup of our carefully crafted coffee.</p>
         <a href="{% url 'shop:shop' %}" class="mt-8 sm:mt-10 inline-block slide-fill-btn text-base sm:text-lg">Taste
@@ -44,8 +44,8 @@
     <div class="absolute inset-0 bg-gradient-to-b from-black/30 to-black/60"></div>
     <div class="absolute inset-0 flex items-center justify-center text-center px-4 sm:px-6">
       <div class="max-w-4xl">
-        <h1 class="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold text-white leading-none">Sweet Coffee<br><span
-            class="text-emerald-400">Perfect Morning</span></h1>
+        <h1 class="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold text-white leading-none">Sweet pleasant <br><span
+            class="text-emerald-400">and well balanced</span></h1>
         <p class="mt-6 sm:mt-8 text-white text-base sm:text-lg">When you think coffee, think Cattley’s Coffee Blend from
           Cattleya’s Coffee; a meticulously crafted medium-dark roast. .</p>
         <a href="{% url 'shop:shop' %}" class="mt-8 sm:mt-10 inline-block slide-fill-btn text-base sm:text-lg">Taste
@@ -207,8 +207,7 @@
 </section>
 
 <!-- Recent Articles (Blog) -->
-<section class="py-16 md:py-24 bg-[#f8f4eb] bg-[radial-gradient(#e5d9c8_0.8px,transparent_1px)]
-                bg-[length:30px_30px]">
+<section class="py-16 md:py-24 bg-[#f8f4eb] bg-[radial-gradient(#e5d9c8_0.8px,transparent_1px)] bg-[length:30px_30px]">
   <div class="max-w-8xl mx-auto px-4 sm:px-6">
 
     <!-- Header -->
@@ -216,99 +215,36 @@
       <span class="text-emerald-600 font-medium tracking-wider text-sm">Our blog</span>
       <h2 class="text-4xl md:text-5xl font-bold mt-3">Recent Articles</h2>
     </div>
-    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 md:gap-8">
 
-      <!-- Article 1 -->
-      <div class="bg-white rounded-3xl overflow-hidden shadow-lg hover:shadow-2xl transition-all group">
-        <div class="relative">
-          <img src="{% static 'images/blog1.jpg' %}" class="w-full h-56 object-cover">
-          <div class="absolute top-4 left-4 bg-emerald-600 text-white text-xs font-medium px-5 py-1.5 rounded-full">
-            Focus</div>
+    <!-- Single Article Card (centered, max width constrained) -->
+    <div class="flex justify-center">
+      <div class="bg-white rounded-3xl overflow-hidden shadow-lg hover:shadow-2xl transition-all group w-full max-w-sm sm:max-w-md">
+        <div class="relative overflow-hidden">
+          <img src="{% static 'images/gallery2.jpg' %}" class="w-full h-64 object-cover group-hover:scale-105 transition-transform duration-500" alt="The Transformative Power of Cattleya's Coffee">
+          <div class="absolute top-4 left-4 bg-emerald-600 text-white text-xs font-medium px-5 py-1.5 rounded-full">Rituals</div>
         </div>
         <div class="p-6">
           <div class="flex items-center gap-4 text-xs text-gray-500 mb-4">
-            <span>🗓 May 12, 2025</span>
-            <span class="flex items-center gap-1"><i class="fas fa-comment-dots"></i> 0</span>
-            <span class="flex items-center gap-1"><i class="fas fa-eye"></i> 552</span>
+            <span>🗓 April 28, 2026</span>
+            <span class="flex items-center gap-1"><i class="fas fa-comment-dots"></i> 3</span>
+            <span class="flex items-center gap-1"><i class="fas fa-eye"></i> 824</span>
           </div>
-          <h3 class="text-xl font-bold text-gray-900 mb-3 leading-tight">The Alchemy of Focus</h3>
+          <h3 class="text-xl font-bold text-gray-900 mb-3 leading-tight">The Transformative Power of Cattleya's Coffee</h3>
           <p class="text-gray-600 text-sm line-clamp-3 mb-6">
-            Coffee doesn't just wake you up—it sharpens the mind. Discover how to harness the transformative power of
-            focus and create a ritual that tells your brain it's time to create.
+            Coffee isn't just a beverage — it's a ritual, a catalyst, and a quiet revolution in a cup. Discover how to invoke it with purpose, presence, and intention every single day.
           </p>
-          <a href="{% url 'blog' %}" class="text-emerald-600 font-medium text-sm hover:text-emerald-700">Read More →</a>
-        </div>
-      </div>
-      <!-- Article 2 -->
-      <div class="bg-white rounded-3xl overflow-hidden shadow-lg hover:shadow-2xl transition-all group">
-        <div class="relative">
-          <img src="{% static 'images/blog2.jpg' %}" class="w-full h-56 object-cover">
-          <div class="absolute top-4 left-4 bg-emerald-600 text-white text-xs font-medium px-5 py-1.5 rounded-full">
-            Connection</div>
-        </div>
-        <div class="p-6">
-          <div class="flex items-center gap-4 text-xs text-gray-500 mb-4">
-            <span>🗓 May 22, 2025</span>
-            <span class="flex items-center gap-1"><i class="fas fa-comment-dots"></i> 0</span>
-            <span class="flex items-center gap-1"><i class="fas fa-eye"></i> 472</span>
-          </div>
-          <h3 class="text-xl font-bold text-gray-900 mb-3 leading-tight">The Social Glue</h3>
-          <p class="text-gray-600 text-sm line-clamp-3 mb-6">
-            From coffeehouse meetings to kitchen-table talks, coffee is a connector. Learn how a simple cup becomes the
-            bridge between hearts, hands, and minds.
-          </p>
-          <a href="{% url 'blog' %}" class="text-emerald-600 font-medium text-sm hover:text-emerald-700">Read More →</a>
-        </div>
-      </div>
-      <!-- Article 3 -->
-      <div class="bg-white rounded-3xl overflow-hidden shadow-lg hover:shadow-2xl transition-all group">
-        <div class="relative">
-          <img src="{% static 'images/blog3.jpg' %}" class="w-full h-56 object-cover">
-          <div class="absolute top-4 left-4 bg-emerald-600 text-white text-xs font-medium px-5 py-1.5 rounded-full">
-            Mindfulness</div>
-        </div>
-        <div class="p-6">
-          <div class="flex items-center gap-4 text-xs text-gray-500 mb-4">
-            <span>🗓 June 8, 2025</span>
-            <span class="flex items-center gap-1"><i class="fas fa-comment-dots"></i> 0</span>
-            <span class="flex items-center gap-1"><i class="fas fa-eye"></i> 462</span>
-          </div>
-          <h3 class="text-xl font-bold text-gray-900 mb-3 leading-tight">The Mindfulness Pause</h3>
-          <p class="text-gray-600 text-sm line-clamp-3 mb-6">
-            That steamy cup forces a pause in a frantic day. Turn brewing into meditation, and experience the profound
-            power of presence in five mindful minutes.
-          </p>
-          <a href="{% url 'blog' %}" class="text-emerald-600 font-medium text-sm hover:text-emerald-700">Read More →</a>
-        </div>
-      </div>
-      <!-- Article 4 -->
-      <div class="bg-white rounded-3xl overflow-hidden shadow-lg hover:shadow-2xl transition-all group">
-        <div class="relative">
-          <img src="{% static 'images/blog4.jpg' %}" class="w-full h-56 object-cover">
-          <div class="absolute top-4 left-4 bg-emerald-600 text-white text-xs font-medium px-5 py-1.5 rounded-full">
-            Ritual</div>
-        </div>
-        <div class="p-6">
-          <div class="flex items-center gap-4 text-xs text-gray-500 mb-4">
-            <span>🗓 June 10, 2025</span>
-            <span class="flex items-center gap-1"><i class="fas fa-comment-dots"></i> 0</span>
-            <span class="flex items-center gap-1"><i class="fas fa-eye"></i> 431</span>
-          </div>
-          <h3 class="text-xl font-bold text-gray-900 mb-3 leading-tight">The Perpetual Brew</h3>
-          <p class="text-gray-600 text-sm line-clamp-3 mb-6">
-            A daily devotion for coffee lovers. Discover why that quiet moment with steam rising between your palms is a
-            sacred pact of self-respect and wonder.
-          </p>
-          <a href="{% url 'blog' %}" class="text-emerald-600 font-medium text-sm hover:text-emerald-700">Read More →</a>
+          <a href="/blog/#open-article" class="text-emerald-600 font-medium text-sm hover:text-emerald-700">Read More →</a>
         </div>
       </div>
     </div>
+
     <div class="flex justify-center mt-12">
-      <a href="{% url 'blog' %}"
+      <a href="/blog/"
         class="special-read-more-btn px-10 sm:px-16 py-5 md:py-6 rounded-2xl font-semibold text-lg md:text-xl tracking-wide">
-        Read More
+        Visit Blog
       </a>
     </div>
+  </div>
 </section>
 
 <!-- GALLERY SECTION - Image Accordion -->
@@ -322,74 +258,196 @@
       <!-- Gallery Item 1 -->
       <article
         class="group/article relative w-full rounded-2xl overflow-hidden md:group-hover:[&:not(:hover)]:w-[16.66%] md:group-focus-within:[&:not(:focus-within):not(:hover)]:w-[16.66%] transition-all duration-300 ease-[cubic-bezier(.5,.85,.25,1.15)] before:absolute before:inset-x-0 before:bottom-0 before:h-1/3 before:bg-gradient-to-t before:from-black/50 before:transition-opacity md:before:opacity-0 md:hover:before:opacity-100 focus-within:before:opacity-100 after:opacity-0 md:group-hover:[&:not(:hover)]:after:opacity-100 md:group-focus-within:[&:not(:focus-within):not(:hover)]:after:opacity-100 after:absolute after:inset-0 after:bg-white/20 after:backdrop-blur after:transition-all focus-within:ring focus-within:ring-emerald-400">
-        <a class="absolute inset-0 text-white z-10" href="#">
-          <span
-            class="absolute inset-x-0 bottom-0 text-base md:text-lg font-medium p-6 md:px-8 md:py-6 md:whitespace-nowrap md:truncate md:opacity-0 group-hover/article:opacity-100 group-focus-within/article:opacity-100 md:translate-y-2 group-hover/article:translate-y-0 group-focus-within/article:translate-y-0 transition duration-200 ease-[cubic-bezier(.5,.85,.25,1.8)] group-hover/article:delay-300 group-focus-within/article:delay-300">Espresso
-            Moments</span>
-        </a>
-        <img class="object-cover h-72 md:h-[480px] md:w-auto w-full" src="{% static 'images/gallery1.jpg' %}"
-          alt="Gallery 1">
+        <button class="gallery-trigger absolute inset-0 z-10 cursor-zoom-in" data-index="0" aria-label="Preview Gallery 1">
+          <span class="absolute bottom-4 right-4 bg-black/50 text-white rounded-full p-2 opacity-0 group-hover/article:opacity-100 transition duration-200">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-4.35-4.35M17 11A6 6 0 1 1 5 11a6 6 0 0 1 12 0zm0 0l4 4" /></svg>
+          </span>
+        </button>
+        <img class="object-cover h-72 md:h-[480px] md:w-auto w-full pointer-events-none" src="{% static 'images/gallery1.jpg' %}" alt="Gallery 1">
       </article>
+
       <!-- Gallery Item 2 -->
       <article
         class="group/article relative w-full rounded-2xl overflow-hidden md:group-hover:[&:not(:hover)]:w-[16.66%] md:group-focus-within:[&:not(:focus-within):not(:hover)]:w-[16.66%] transition-all duration-300 ease-[cubic-bezier(.5,.85,.25,1.15)] before:absolute before:inset-x-0 before:bottom-0 before:h-1/3 before:bg-gradient-to-t before:from-black/50 before:transition-opacity md:before:opacity-0 md:hover:before:opacity-100 focus-within:before:opacity-100 after:opacity-0 md:group-hover:[&:not(:hover)]:after:opacity-100 md:group-focus-within:[&:not(:focus-within):not(:hover)]:after:opacity-100 after:absolute after:inset-0 after:bg-white/20 after:backdrop-blur after:transition-all focus-within:ring focus-within:ring-emerald-400">
-        <a class="absolute inset-0 text-white z-10" href="#">
-          <span
-            class="absolute inset-x-0 bottom-0 text-base md:text-lg font-medium p-6 md:px-8 md:py-6 md:whitespace-nowrap md:truncate md:opacity-0 group-hover/article:opacity-100 group-focus-within/article:opacity-100 md:translate-y-2 group-hover/article:translate-y-0 group-focus-within/article:translate-y-0 transition duration-200 ease-[cubic-bezier(.5,.85,.25,1.8)] group-hover/article:delay-300 group-focus-within/article:delay-300">Latte
-            Love</span>
-        </a>
-        <img class="object-cover h-72 md:h-[480px] md:w-auto w-full" src="{% static 'images/gallery2.jpg' %}"
-          alt="Gallery 2">
+        <button class="gallery-trigger absolute inset-0 z-10 cursor-zoom-in" data-index="1" aria-label="Preview Gallery 2">
+          <span class="absolute bottom-4 right-4 bg-black/50 text-white rounded-full p-2 opacity-0 group-hover/article:opacity-100 transition duration-200">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-4.35-4.35M17 11A6 6 0 1 1 5 11a6 6 0 0 1 12 0zm0 0l4 4" /></svg>
+          </span>
+        </button>
+        <img class="object-cover h-72 md:h-[480px] md:w-auto w-full pointer-events-none" src="{% static 'images/gallery2.jpg' %}" alt="Gallery 2">
       </article>
+
       <!-- Gallery Item 3 -->
       <article
         class="group/article relative w-full rounded-2xl overflow-hidden md:group-hover:[&:not(:hover)]:w-[16.66%] md:group-focus-within:[&:not(:focus-within):not(:hover)]:w-[16.66%] transition-all duration-300 ease-[cubic-bezier(.5,.85,.25,1.15)] before:absolute before:inset-x-0 before:bottom-0 before:h-1/3 before:bg-gradient-to-t before:from-black/50 before:transition-opacity md:before:opacity-0 md:hover:before:opacity-100 focus-within:before:opacity-100 after:opacity-0 md:group-hover:[&:not(:hover)]:after:opacity-100 md:group-focus-within:[&:not(:focus-within):not(:hover)]:after:opacity-100 after:absolute after:inset-0 after:bg-white/20 after:backdrop-blur after:transition-all focus-within:ring focus-within:ring-emerald-400">
-        <a class="absolute inset-0 text-white z-10" href="#">
-          <span
-            class="absolute inset-x-0 bottom-0 text-base md:text-lg font-medium p-6 md:px-8 md:py-6 md:whitespace-nowrap md:truncate md:opacity-0 group-hover/article:opacity-100 group-focus-within/article:opacity-100 md:translate-y-2 group-hover/article:translate-y-0 group-focus-within/article:translate-y-0 transition duration-200 ease-[cubic-bezier(.5,.85,.25,1.8)] group-hover/article:delay-300 group-focus-within/article:delay-300">Barista
-            Craft</span>
-        </a>
-        <img class="object-cover h-72 md:h-[480px] md:w-auto w-full" src="{% static 'images/gallery3.jpg' %}"
-          alt="Gallery 3">
+        <button class="gallery-trigger absolute inset-0 z-10 cursor-zoom-in" data-index="2" aria-label="Preview Gallery 3">
+          <span class="absolute bottom-4 right-4 bg-black/50 text-white rounded-full p-2 opacity-0 group-hover/article:opacity-100 transition duration-200">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-4.35-4.35M17 11A6 6 0 1 1 5 11a6 6 0 0 1 12 0zm0 0l4 4" /></svg>
+          </span>
+        </button>
+        <img class="object-cover h-72 md:h-[480px] md:w-auto w-full pointer-events-none" src="{% static 'images/gallery3.jpg' %}" alt="Gallery 3">
       </article>
+
       <!-- Gallery Item 4 -->
       <article
         class="group/article relative w-full rounded-2xl overflow-hidden md:group-hover:[&:not(:hover)]:w-[16.66%] md:group-focus-within:[&:not(:focus-within):not(:hover)]:w-[16.66%] transition-all duration-300 ease-[cubic-bezier(.5,.85,.25,1.15)] before:absolute before:inset-x-0 before:bottom-0 before:h-1/3 before:bg-gradient-to-t before:from-black/50 before:transition-opacity md:before:opacity-0 md:hover:before:opacity-100 focus-within:before:opacity-100 after:opacity-0 md:group-hover:[&:not(:hover)]:after:opacity-100 md:group-focus-within:[&:not(:focus-within):not(:hover)]:after:opacity-100 after:absolute after:inset-0 after:bg-white/20 after:backdrop-blur after:transition-all focus-within:ring focus-within:ring-emerald-400">
-        <a class="absolute inset-0 text-white z-10" href="#">
-          <span
-            class="absolute inset-x-0 bottom-0 text-base md:text-lg font-medium p-6 md:px-8 md:py-6 md:whitespace-nowrap md:truncate md:opacity-0 group-hover/article:opacity-100 group-focus-within/article:opacity-100 md:translate-y-2 group-hover/article:translate-y-0 group-focus-within/article:translate-y-0 transition duration-200 ease-[cubic-bezier(.5,.85,.25,1.8)] group-hover/article:delay-300 group-focus-within/article:delay-300">Cozy
-            Vibes</span>
-        </a>
-        <img class="object-cover h-72 md:h-[480px] md:w-auto w-full" src="{% static 'images/gallery4.jpg' %}"
-          alt="Gallery 4">
+        <button class="gallery-trigger absolute inset-0 z-10 cursor-zoom-in" data-index="3" aria-label="Preview Gallery 4">
+          <span class="absolute bottom-4 right-4 bg-black/50 text-white rounded-full p-2 opacity-0 group-hover/article:opacity-100 transition duration-200">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-4.35-4.35M17 11A6 6 0 1 1 5 11a6 6 0 0 1 12 0zm0 0l4 4" /></svg>
+          </span>
+        </button>
+        <img class="object-cover h-72 md:h-[480px] md:w-auto w-full pointer-events-none" src="{% static 'images/gallery4.jpg' %}" alt="Gallery 4">
       </article>
+
       <!-- Gallery Item 5 -->
       <article
         class="group/article relative w-full rounded-2xl overflow-hidden md:group-hover:[&:not(:hover)]:w-[16.66%] md:group-focus-within:[&:not(:focus-within):not(:hover)]:w-[16.66%] transition-all duration-300 ease-[cubic-bezier(.5,.85,.25,1.15)] before:absolute before:inset-x-0 before:bottom-0 before:h-1/3 before:bg-gradient-to-t before:from-black/50 before:transition-opacity md:before:opacity-0 md:hover:before:opacity-100 focus-within:before:opacity-100 after:opacity-0 md:group-hover:[&:not(:hover)]:after:opacity-100 md:group-focus-within:[&:not(:focus-within):not(:hover)]:after:opacity-100 after:absolute after:inset-0 after:bg-white/20 after:backdrop-blur after:transition-all focus-within:ring focus-within:ring-emerald-400">
-        <a class="absolute inset-0 text-white z-10" href="#">
-          <span
-            class="absolute inset-x-0 bottom-0 text-base md:text-lg font-medium p-6 md:px-8 md:py-6 md:whitespace-nowrap md:truncate md:opacity-0 group-hover/article:opacity-100 group-focus-within/article:opacity-100 md:translate-y-2 group-hover/article:translate-y-0 group-focus-within/article:translate-y-0 transition duration-200 ease-[cubic-bezier(.5,.85,.25,1.8)] group-hover/article:delay-300 group-focus-within/article:delay-300">Bean
-            Selection</span>
-        </a>
-        <img class="object-cover h-72 md:h-[480px] md:w-auto w-full" src="{% static 'images/gallery5.jpg' %}"
-          alt="Gallery 5">
+        <button class="gallery-trigger absolute inset-0 z-10 cursor-zoom-in" data-index="4" aria-label="Preview Gallery 5">
+          <span class="absolute bottom-4 right-4 bg-black/50 text-white rounded-full p-2 opacity-0 group-hover/article:opacity-100 transition duration-200">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-4.35-4.35M17 11A6 6 0 1 1 5 11a6 6 0 0 1 12 0zm0 0l4 4" /></svg>
+          </span>
+        </button>
+        <img class="object-cover h-72 md:h-[480px] md:w-auto w-full pointer-events-none" src="{% static 'images/gallery5.jpg' %}" alt="Gallery 5">
       </article>
+
       <!-- Gallery Item 6 -->
       <article
         class="group/article relative w-full rounded-2xl overflow-hidden md:group-hover:[&:not(:hover)]:w-[16.66%] md:group-focus-within:[&:not(:focus-within):not(:hover)]:w-[16.66%] transition-all duration-300 ease-[cubic-bezier(.5,.85,.25,1.15)] before:absolute before:inset-x-0 before:bottom-0 before:h-1/3 before:bg-gradient-to-t before:from-black/50 before:transition-opacity md:before:opacity-0 md:hover:before:opacity-100 focus-within:before:opacity-100 after:opacity-0 md:group-hover:[&:not(:hover)]:after:opacity-100 md:group-focus-within:[&:not(:focus-within):not(:hover)]:after:opacity-100 after:absolute after:inset-0 after:bg-white/20 after:backdrop-blur after:transition-all focus-within:ring focus-within:ring-emerald-400">
-        <a class="absolute inset-0 text-white z-10" href="#">
-          <span
-            class="absolute inset-x-0 bottom-0 text-base md:text-lg font-medium p-6 md:px-8 md:py-6 md:whitespace-nowrap md:truncate md:opacity-0 group-hover/article:opacity-100 group-focus-within/article:opacity-100 md:translate-y-2 group-hover/article:translate-y-0 group-focus-within/article:translate-y-0 transition duration-200 ease-[cubic-bezier(.5,.85,.25,1.8)] group-hover/article:delay-300 group-focus-within/article:delay-300">Social
-            Moments</span>
-        </a>
-        <img class="object-cover h-72 md:h-[480px] md:w-auto w-full" src="{% static 'images/gallery6.jpg' %}"
-          alt="Gallery 6">
+        <button class="gallery-trigger absolute inset-0 z-10 cursor-zoom-in" data-index="5" aria-label="Preview Gallery 6">
+          <span class="absolute bottom-4 right-4 bg-black/50 text-white rounded-full p-2 opacity-0 group-hover/article:opacity-100 transition duration-200">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-4.35-4.35M17 11A6 6 0 1 1 5 11a6 6 0 0 1 12 0zm0 0l4 4" /></svg>
+          </span>
+        </button>
+        <img class="object-cover h-72 md:h-[480px] md:w-auto w-full pointer-events-none" src="{% static 'images/gallery6.jpg' %}" alt="Gallery 6">
       </article>
+
     </div>
     <!-- End: Image Accordion Component -->
-
   </div>
 </section>
+
+<!-- Lightbox Modal -->
+<div id="gallery-lightbox" class="fixed inset-0 z-[9999] bg-black/90 backdrop-blur-sm hidden items-center justify-center" role="dialog" aria-modal="true" aria-label="Image preview">
+
+  <!-- Close button -->
+  <button id="lightbox-close" class="absolute top-4 right-4 z-10 h-11 w-11 rounded-full bg-white/10 hover:bg-white/25 text-white flex items-center justify-center transition" aria-label="Close preview">
+    <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
+  </button>
+
+  <!-- Counter -->
+  <div id="lightbox-counter" class="absolute top-4 left-1/2 -translate-x-1/2 text-white/60 text-sm font-medium tabular-nums"></div>
+
+  <!-- Prev button -->
+  <button id="lightbox-prev" class="absolute left-3 sm:left-6 z-10 h-12 w-12 rounded-full bg-white/10 hover:bg-white/25 text-white flex items-center justify-center transition" aria-label="Previous image">
+    <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"/></svg>
+  </button>
+
+  <!-- Image wrapper -->
+  <div class="w-full h-full flex items-center justify-center px-20 py-16">
+    <img id="lightbox-img" src="" alt="" class="max-w-full max-h-full object-contain rounded-xl shadow-2xl transition-opacity duration-200">
+  </div>
+
+  <!-- Next button -->
+  <button id="lightbox-next" class="absolute right-3 sm:right-6 z-10 h-12 w-12 rounded-full bg-white/10 hover:bg-white/25 text-white flex items-center justify-center transition" aria-label="Next image">
+    <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+  </button>
+
+  <!-- Dot indicators -->
+  <div id="lightbox-dots" class="absolute bottom-5 left-1/2 -translate-x-1/2 flex gap-2"></div>
+</div>
+
+<script>
+(() => {
+  const images = [
+    { src: "{% static 'images/gallery1.jpg' %}", alt: "Gallery 1" },
+    { src: "{% static 'images/gallery2.jpg' %}", alt: "Gallery 2" },
+    { src: "{% static 'images/gallery3.jpg' %}", alt: "Gallery 3" },
+    { src: "{% static 'images/gallery4.jpg' %}", alt: "Gallery 4" },
+    { src: "{% static 'images/gallery5.jpg' %}", alt: "Gallery 5" },
+    { src: "{% static 'images/gallery6.jpg' %}", alt: "Gallery 6" },
+  ];
+
+  const lightbox   = document.getElementById("gallery-lightbox");
+  const img        = document.getElementById("lightbox-img");
+  const counter    = document.getElementById("lightbox-counter");
+  const dotsWrap   = document.getElementById("lightbox-dots");
+  const btnClose   = document.getElementById("lightbox-close");
+  const btnPrev    = document.getElementById("lightbox-prev");
+  const btnNext    = document.getElementById("lightbox-next");
+
+  let current = 0;
+
+  // Build dots
+  const dots = images.map((_, i) => {
+    const d = document.createElement("button");
+    d.className = "h-2 rounded-full transition-all duration-200 bg-white/40";
+    d.setAttribute("aria-label", `Go to image ${i + 1}`);
+    d.addEventListener("click", () => goTo(i));
+    dotsWrap.appendChild(d);
+    return d;
+  });
+
+  function goTo(index) {
+    current = (index + images.length) % images.length;
+    img.style.opacity = "0";
+    setTimeout(() => {
+      img.src = images[current].src;
+      img.alt = images[current].alt;
+      img.style.opacity = "1";
+    }, 150);
+    counter.textContent = `${current + 1} / ${images.length}`;
+    dots.forEach((d, i) => {
+      d.className = i === current
+        ? "h-2 w-6 rounded-full transition-all duration-200 bg-emerald-500"
+        : "h-2 w-2 rounded-full transition-all duration-200 bg-white/40";
+    });
+  }
+
+  function open(index) {
+    current = index;
+    goTo(current);
+    lightbox.classList.remove("hidden");
+    lightbox.classList.add("flex");
+    document.body.style.overflow = "hidden";
+  }
+
+  function close() {
+    lightbox.classList.add("hidden");
+    lightbox.classList.remove("flex");
+    document.body.style.overflow = "";
+  }
+
+  // Trigger buttons
+  document.querySelectorAll(".gallery-trigger").forEach(btn => {
+    btn.addEventListener("click", () => open(Number(btn.dataset.index)));
+  });
+
+  btnClose.addEventListener("click", close);
+  btnPrev.addEventListener("click", () => goTo(current - 1));
+  btnNext.addEventListener("click", () => goTo(current + 1));
+
+  // Click outside image to close
+  lightbox.addEventListener("click", (e) => {
+    if (e.target === lightbox) close();
+  });
+
+  // Keyboard navigation
+  document.addEventListener("keydown", (e) => {
+    if (lightbox.classList.contains("hidden")) return;
+    if (e.key === "Escape")      close();
+    if (e.key === "ArrowLeft")   goTo(current - 1);
+    if (e.key === "ArrowRight")  goTo(current + 1);
+  });
+
+  // Touch/swipe support
+  let touchStartX = 0;
+  lightbox.addEventListener("touchstart", (e) => { touchStartX = e.touches[0].clientX; }, { passive: true });
+  lightbox.addEventListener("touchend", (e) => {
+    const diff = touchStartX - e.changedTouches[0].clientX;
+    if (Math.abs(diff) > 50) diff > 0 ? goTo(current + 1) : goTo(current - 1);
+  });
+})();
+</script>
 
 <!-- GO TOP BUTTON -->
 <button onclick="scrollToTop()" id="goTopBtn"

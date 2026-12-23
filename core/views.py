@@ -136,7 +136,7 @@ def checkout_page(request):
     full_message = "\n".join(message_lines)
 
     # === CHANGE THIS TO YOUR REAL WHATSAPP NUMBER ===
-    YOUR_WHATSAPP_NUMBER = "+211924263348"   # ←←←←← PUT YOUR FULL NUMBER HERE (with +256)
+    YOUR_WHATSAPP_NUMBER = "+256703495252"   # ←←←←← PUT YOUR FULL NUMBER HERE (with +256)
 
     whatsapp_text = quote(full_message)
     whatsapp_url = f"https://wa.me/{YOUR_WHATSAPP_NUMBER.replace('+', '')}?text={whatsapp_text}"
