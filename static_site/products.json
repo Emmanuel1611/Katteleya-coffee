@@ -1,0 +1,15 @@
+[
+  {"id": 2, "name": "Ground Coffee -- 500g", "category": "Blend", "price": 30000, "image": "products/productbag7_P1s3xQ6.jpg", "available": true},
+  {"id": 3, "name": "Ground Coffee -- 1kg", "category": "Blend", "price": 60000, "image": "products/productbag7_q30nyqN.jpg", "available": true},
+  {"id": 4, "name": "Ground Coffee -- 100g", "category": "Blend", "price": 8000, "image": "products/productbag9_OdtyIsE.jpg", "available": true},
+  {"id": 5, "name": "Ground Coffee -- 250g", "category": "Blend", "price": 20000, "image": "products/product_bag5_yJIgDbZ.jpg", "available": true},
+  {"id": 6, "name": "Ground Coffee -- 200g", "category": "Blend", "price": 15000, "image": "products/products-bag2_exRRw78.jpg", "available": true},
+  {"id": 8, "name": "Coffee Beans -- 200g", "category": "Pure Arabica", "price": 15000, "image": "products/products-bag4_qJAEaob.jpg", "available": true},
+  {"id": 9, "name": "Coffee Beans -- 250g", "category": "Pure Arabica", "price": 20000, "image": "products/products-bag1_0ijTYFQ.jpg", "available": true},
+  {"id": 10, "name": "Coffee Beans -- 500g", "category": "Pure Arabica", "price": 40000, "image": "products/products-bag1_z2IrLtX.jpg", "available": true},
+  {"id": 11, "name": "Coffee Beans -- 1kg", "category": "Pure Arabica", "price": 75000, "image": "products/products-bag1_kLpVAiT.jpg", "available": true},
+  {"id": 12, "name": "Green beans --  200g", "category": "Green Coffee", "price": 15000, "image": "products/products-bag3_0GPnDQP.jpg", "available": false},
+  {"id": 13, "name": "Green Coffee beans -- 500g", "category": "Green Coffee", "price": 40000, "image": "products/productbag6_RIicD15.jpg", "available": false},
+  {"id": 14, "name": "Green Coffee -- 100g", "category": "Green Coffee", "price": 8000, "image": "products/productbag8_vpQ0MbX.jpg", "available": false},
+  {"id": 15, "name": "Green Coffee Beans  -- 250g", "category": "Green Coffee", "price": 20000, "image": "products/products-bag3_iiNchlz.jpg", "available": false}
+]

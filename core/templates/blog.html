@@ -1,13 +1,12 @@
 {% extends 'base.html' %}
 {% load static %}
-
 {% block content %}
 <section class="relative min-h-[45vh] md:min-h-[52vh] bg-cover bg-center bg-no-repeat flex items-center justify-center"
-    style="background-image: url('{% static "images/coffee-dark-bg.jpg" %}');">
+    style="background-image: url('{% static 'images/coffee-dark-bg.jpg' %}');">
     <div class="absolute inset-0 bg-black/70"></div>
     <div class="relative z-10 text-center text-white mt-20 sm:mt-24 md:mt-28 px-4 sm:px-6">
         <div class="mt-4 sm:mt-5 flex items-center justify-center gap-3 text-base sm:text-lg font-semibold">
-            <a href="{% url 'home' %}" class="text-emerald-500 hover:text-emerald-400">Home</a>
+            <a href="/" class="text-emerald-500 hover:text-emerald-400">Home</a>
             <span class="text-white/80">/</span>
             <span>Blog</span>
         </div>
@@ -51,14 +50,11 @@
             <div class="absolute inset-0 bg-gradient-to-r from-black/70 via-black/40 to-transparent"></div>
             <div class="relative z-10 p-6 sm:p-8 md:p-12 lg:p-14 max-w-3xl">
                 <span class="inline-block bg-emerald-600 text-white text-xs uppercase tracking-wider px-4 py-2 rounded-full mb-6">Featured</span>
-                <h2 class="text-2xl sm:text-3xl md:text-5xl font-extrabold leading-tight">The Ritual of Slow Coffee: How to Build a Morning Practice You’ll Keep</h2>
+                <h2 class="text-2xl sm:text-3xl md:text-5xl font-extrabold leading-tight">The Ritual of Slow Coffee: How to Build a Morning Practice You'll Keep</h2>
                 <p class="mt-4 sm:mt-5 text-white/90 text-base md:text-lg leading-relaxed">
                     Build consistency, focus, and calm with a coffee ritual designed for real mornings. From bean choice to first sip, this guide helps you create a meaningful routine.
                 </p>
-                <button data-readmore="featured"
-                    class="read-more-btn mt-6 sm:mt-8 inline-flex items-center gap-2 bg-white text-zinc-900 hover:bg-emerald-500 hover:text-white transition px-6 py-3 rounded-full font-semibold">
-                    Read Full Story <i class="fa-solid fa-arrow-right text-sm"></i>
-                </button>
+    
             </div>
         </article>
 
@@ -88,16 +84,16 @@
 </section>
 
 <div id="readmore-modal" class="fixed inset-0 z-[9999] bg-black/60 hidden items-center justify-center p-4">
-    <div class="bg-white w-full max-w-3xl rounded-3xl overflow-hidden shadow-2xl">
-        <div class="p-6 md:p-8 border-b border-gray-200 flex items-start justify-between gap-4">
+    <div class="bg-white w-full max-w-3xl rounded-3xl overflow-hidden shadow-2xl max-h-[90vh] flex flex-col">
+        <div class="p-6 md:p-8 border-b border-gray-200 flex items-start justify-between gap-4 flex-shrink-0">
             <h4 id="modal-title" class="text-2xl md:text-3xl font-extrabold text-zinc-900"></h4>
-            <button id="close-modal" class="h-10 w-10 rounded-full bg-gray-100 hover:bg-gray-200">
+            <button id="close-modal" class="h-10 w-10 rounded-full bg-gray-100 hover:bg-gray-200 flex-shrink-0 flex items-center justify-center">
                 <i class="fa-solid fa-xmark"></i>
             </button>
         </div>
-        <div class="p-6 md:p-8">
+        <div class="p-6 md:p-8 overflow-y-auto">
             <p id="modal-meta" class="text-sm text-gray-500 mb-4"></p>
-            <p id="modal-content" class="text-base text-gray-700 leading-relaxed"></p>
+            <div id="modal-content" class="text-base text-gray-700 leading-relaxed space-y-4"></div>
         </div>
     </div>
 </div>
@@ -107,69 +103,44 @@
     const posts = [
         {
             id: 1,
-            title: "The Alchemy of Focus",
-            category: "focus",
-            date: "May 12, 2026",
-            views: 552,
-            comments: 0,
-            image: "{% static 'images/tasty-coffee.jpg' %}",
-            excerpt: "Coffee doesn’t just wake you up—it sharpens your mind. Build a deep-work ritual around your first cup.",
-            content: "A productive coffee ritual starts before the first sip. Choose a consistent brew method, set a single intention, and remove distractions while brewing. The aroma acts as a cue that transitions your brain into focused work mode. Over time, your mind associates that sequence with clarity and momentum."
-        },
-        {
-            id: 2,
-            title: "Pour-Over Basics for Better Flavor",
-            category: "brew-guides",
-            date: "May 15, 2026",
-            views: 418,
-            comments: 4,
-            image: "{% static 'images/tasty-bakery.jpg' %}",
-            excerpt: "Master grind size, bloom time, and pour rate for cleaner, sweeter cups at home.",
-            content: "Start with a medium-fine grind, fresh beans, and a 1:16 coffee-to-water ratio. Bloom for 30–40 seconds to release gas, then pour in controlled circles. Keep your kettle steady and avoid over-agitation. These small details make the cup more balanced and expressive."
-        },
-        {
-            id: 3,
-            title: "Coffee Origins: Why Region Matters",
-            category: "origins",
-            date: "May 18, 2026",
-            views: 603,
-            comments: 2,
-            image: "{% static 'images/products-bag1.jpg' %}",
-            excerpt: "From Ethiopia’s florals to Colombia’s caramel notes—origin shapes every sip.",
-            content: "Climate, altitude, soil, and processing all influence flavor. Ethiopian lots can be tea-like and floral, while Colombian coffees often lean toward caramel sweetness and bright citrus. Learning origin profiles helps you pick beans that match your taste faster."
-        },
-        {
-            id: 4,
-            title: "How Coffee Builds Community",
-            category: "community",
-            date: "May 20, 2026",
-            views: 377,
-            comments: 6,
-            image: "{% static 'images/gallery6.jpg' %}",
-            excerpt: "Coffeehouses remain one of the best spaces for conversation, ideas, and connection.",
-            content: "From casual chats to project planning, cafés foster interactions that digital spaces can’t fully replace. A shared table, warm drink, and relaxed environment create trust and creativity. Coffee is often the beginning of collaboration."
-        },
-        {
-            id: 5,
-            title: "A 10-Minute Evening Coffee Ritual",
+            title: "The Transformative Power of Cattleya's Coffee",
             category: "rituals",
-            date: "May 22, 2026",
-            views: 290,
-            comments: 1,
+            date: "April 28, 2026",
+            views: 824,
+            comments: 0,
             image: "{% static 'images/gallery2.jpg' %}",
-            excerpt: "Wind down with a calm decaf routine and mindful brewing sequence.",
-            content: "Choose a low-caffeine or decaf option, dim bright lights, and brew slowly. Focus on scent, warmth, and pace rather than stimulation. This turns coffee into a reflective ritual that signals your body to transition from work to rest."
-        },
-        {
-            id: 6,
-            title: "Espresso Shot Diagnostics at Home",
-            category: "brew-guides",
-            date: "May 25, 2026",
-            views: 481,
-            comments: 7,
-            image: "{% static 'images/gallery3.jpg' %}",
-            excerpt: "Fix sour, bitter, and weak shots using time, dose, and grind adjustments.",
-            content: "If your shot is sour, grind finer or extend brew time. If bitter, grind coarser or reduce contact time. Keep dose consistent, measure output, and target repeatability. Espresso improves quickly when one variable changes at a time."
+            excerpt: "Coffee isn't just a beverage — it's a ritual, a catalyst, and a quiet revolution in a cup. Discover how to invoke it with purpose, presence, and intention every single day.",
+            content: `
+                <p>Coffee doesn't just "wake you up" — it sharpens the mind. Drink it before deep work, not right upon waking (cortisol is already high then). Try coffee + a 20-minute nap (the "caffeine nap") — you wake up doubly refreshed. Use it as a ritual signal: the smell, the warmth, the first sip tells your brain, <em>"It's time to create."</em></p>
+
+                <h5 class="text-lg font-bold text-zinc-900 mt-6 mb-2">☕ The Social Glue</h5>
+                <p>From coffeehouse meetings to kitchen-table talks, coffee is a connector. Invite someone for coffee — low pressure, high connection. Share a pot with colleagues; ideas flow more freely when hands are warm and minds are open.</p>
+
+                <h5 class="text-lg font-bold text-zinc-900 mt-6 mb-2">⏳ The Mindfulness Pause</h5>
+                <p>That steamy cup forces a pause in a frantic day. Make your coffee slowly — feel the beans, smell the grounds, watch the pour. Use those five minutes of brewing as a meditation. Drink without screens. Just taste, warmth, presence.</p>
+
+                <h5 class="text-lg font-bold text-zinc-900 mt-6 mb-2">💡 The Creative Spark</h5>
+                <p>History's writers, artists, and thinkers often had coffee beside them — not by accident. Keep a notebook nearby during your coffee time. Let ideas rise with the steam. Change your coffee location sometimes — new surroundings plus caffeine can trigger unexpected ideas.</p>
+
+                <h5 class="text-lg font-bold text-zinc-900 mt-6 mb-2">⚡ The Physical Catalyst</h5>
+                <p>Coffee boosts metabolism, enhances athletic performance, and is packed with antioxidants. Have a cup before a workout for more energy and endurance. Use it as a pre-digestive aid (in moderation) — many cultures drink it after meals for good reason.</p>
+
+                <h5 class="text-lg font-bold text-zinc-900 mt-6 mb-2">🧠 The Deeper Transformation</h5>
+                <p>Ultimately, coffee's power is about intentionality. It turns routine into ritual, fatigue into focus, solitude into reflection, and conversation into connection. So tomorrow, when you make your cup — don't just drink it. Invoke it. Set an intention with it. Whether it's clarity, creativity, courage, or calm — let the brew carry that purpose into your body and your day.</p>
+
+                <blockquote class="border-l-4 border-emerald-500 pl-5 italic text-gray-600 my-6">"I'm not saying coffee will solve all your problems. But a day that begins with intention, warmth, and a little magic in a mug is a day already leaning toward wonder. Why would you skip the wonder?"</blockquote>
+
+                <h5 class="text-lg font-bold text-zinc-900 mt-6 mb-2">🌍 You're Drinking Liquid Geography</h5>
+                <p>Every bean has a passport. Ethiopian mist, Brazilian sun, Colombian mountains — all travel to your mug. Your kitchen becomes a portal. From Ottoman coffeehouses to Parisian salons, from revolutionary plots to morning reconciliations, coffee has witnessed humanity's raw, tender hours. Your brew connects you to that ancient fellowship of thinkers and dreamers.</p>
+
+                <h5 class="text-lg font-bold text-zinc-900 mt-6 mb-2">🔥 It's Alchemy You Can Taste</h5>
+                <p>A hard, unyielding bean meets fire, is broken open, meets water, and becomes something fragrant, powerful, life-giving. Beautiful things come from being broken open and infused with purpose. That quiet moment with steam rising between your palms is a pact: <em>"I will care for me first. I will fuel my spirit."</em></p>
+
+                <h5 class="text-lg font-bold text-zinc-900 mt-6 mb-2">📖 You're Writing Your Personal Mythology</h5>
+                <p>The cup you drank while finishing your thesis, the brew that fueled the big idea, the shared pot on a rainy Sunday with someone you love — these are lines in your epic. True devotion knows when to let the cup stay empty. Freedom is in the conscious choice, not the compulsion. Love your coffee, but don't be bound by it. The power was always inside you — the coffee just helps you remember.</p>
+
+                <p class="mt-6 font-semibold text-zinc-900">🫘 Brew it. Sip it. Live it. Share the wonder. And may your cup — and your heart — never run empty.</p>
+            `
         }
     ];
 
@@ -258,31 +229,32 @@
         });
     }
 
+    function openModal(post) {
+        modalTitle.textContent = post.title;
+        modalMeta.textContent = `${post.date} • ${post.category.replace("-", " ")} • ${post.views} views • ${post.comments} comments`;
+        modalContent.innerHTML = post.content;
+        modal.classList.remove("hidden");
+        modal.classList.add("flex");
+        document.body.style.overflow = "hidden";
+    }
+
     function bindReadMore() {
         document.querySelectorAll(".read-more-btn").forEach(btn => {
             btn.addEventListener("click", () => {
                 const id = btn.dataset.readmore;
-                let post;
                 if (id === "featured") {
-                    post = {
-                        title: "The Ritual of Slow Coffee: How to Build a Morning Practice You’ll Keep",
+                    openModal({
+                        title: "The Ritual of Slow Coffee: How to Build a Morning Practice You'll Keep",
                         date: "May 28, 2026",
                         category: "rituals",
                         comments: 3,
                         views: 824,
-                        content: "Sustainable routines are built from small, repeatable actions. Start by selecting one brew method and one cup. Keep your station tidy, pre-measure beans the night before, and brew in silence for two minutes. A meaningful coffee ritual creates emotional stability and makes your mornings more intentional."
-                    };
+                        content: `<p>Sustainable routines are built from small, repeatable actions. Start by selecting one brew method and one cup. Keep your station tidy, pre-measure beans the night before, and brew in silence for two minutes. A meaningful coffee ritual creates emotional stability and makes your mornings more intentional.</p>`
+                    });
                 } else {
-                    post = posts.find(p => String(p.id) === id);
+                    const post = posts.find(p => String(p.id) === id);
+                    if (post) openModal(post);
                 }
-                if (!post) return;
-
-                modalTitle.textContent = post.title;
-                modalMeta.textContent = `${post.date} • ${post.category.replace("-", " ")} • ${post.views} views • ${post.comments} comments`;
-                modalContent.textContent = post.content;
-                modal.classList.remove("hidden");
-                modal.classList.add("flex");
-                document.body.style.overflow = "hidden";
             });
         });
     }
